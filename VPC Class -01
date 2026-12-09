@@ -40,7 +40,63 @@ aws subnet calculator ----------> go to this website to know how much need to ma
 https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html----------------------> reference to read Network ips
 
 
+CIDR Range Formula is 
+10.0.0.0/16
+2 power 32-n -----------> here n = 16
 
+logic to remember how we will get cidr range like below
 
+vpc: 10.0.0.0/16
 
+10.0.0.0./16 means we will get 65536 IP's how we will get this means logic is below  |    again next it will start from 1 like below                                |
+it starts from                                                                       |                                                                              |
+10.0.0.0                                                                             |    10.0.1.0                                                                  |
+10.0.0.1                                                                             |    10.0.1.1                                                                  |
+10.0.0.2                                                                             |    10.0.1.2                                                                  |
+10.0.0.3                                                                             |    10.0.1.3                                                                  |
+10.0.0.4                                                                             |    10.0.1.4                                                                  |
+10.0.0.5                                                                             |    10.0.1.5                                                                  |
+10.0.0.6                                                                             |    10.0.1.6                                                                  |
+10.0.0.7                                                                             |    10.0.1.7                                                                  |
+10.0.0.8                                                                             |    10.0.1.8                                                                  |
+10.0.0.9                                                                             |    10.0.1.9                                                                  |
+10.0.0.10                                                                            |    10.0.1.10                                                                 |
+                                                                                     |                                                                              |
+and upto it will come 255 it is the maximum limit                                    |    and upto it will come 255 it is the maximum limit 10.0.1.255              |
+10.0.0.255                                                                           |                                                                              |
+                                                                                     |                                                                              |
+                                                                                     |
 
+again next it will start from 2 like below
+
+10.0.2.0
+10.0.2.1
+10.0.2.2
+10.0.2.3
+10.0.2.4
+10.0.2.5
+10.0.2.6
+10.0.2.7
+10.0.2.8
+10.0.2.9
+10.0.2.10
+
+and upto it will come 255 it is the maximum limit
+10.0.2.255
+
+again last it will go like this 
+
+10.0.255.0
+10.0.255.1
+10.0.255.2
+10.0.255.3
+10.0.255.4
+10.0.255.5
+10.0.255.6
+10.0.255.7
+10.0.255.8
+10.0.255.9
+10.0.255.10
+
+and upto it will come 255 it is the maximum limit
+10.0.2.255
