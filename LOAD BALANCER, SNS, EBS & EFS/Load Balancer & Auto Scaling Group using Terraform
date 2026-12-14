@@ -146,8 +146,6 @@ user_data = base64encode(<<-EOF
 )
 }
 
-}
-
 resource "aws_elb" "myelb" {
   name = "Terraform_LB"
   subnets = [aws_subnet.subnet1.id, aws_subnet.subnet2.id]
